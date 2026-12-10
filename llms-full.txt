@@ -1,0 +1,111 @@
+# Snoot Club — Full Factual Reference
+Last updated: 2026-12-10
+
+## Brand Summary
+- Brand Name: Snoot Club
+- Tagline: For the whole family, tails included.
+- Market & Locale: India (en-IN)
+- Currency: INR (₹)
+- Domain: https://projectweb3002.github.io/snoot-club/
+- Audience: Indian dog and cat families, with Indian Indie dogs and rescues at the heart of the brand.
+- Storefront Status: Demo checkout mode until live Razorpay payment integration and fulfilment are connected.
+
+## Core Products
+### Mesh Harness
+- URL: https://projectweb3002.github.io/snoot-clubproduct-mesh-harness.html
+- SKU: mesh-harness
+- Price: ₹1,299 (INR)
+- Category: Walk & Travel (https://projectweb3002.github.io/snoot-club/shop-walk-travel.html)
+- Suitable For: dog
+- Options (Size): Small, Medium, Large
+- Summary: Built for daily neighbourhood strolls and sudden squirrel sprints. Our Mesh Harness pairs soft breathable padding with easy-clip buckles so getting out the door takes seconds — whether you have a lively Indie pup or a gentle senior.
+- Highlights: Lightweight, breathable mesh design suited for warm weather; Adjustable straps for a comfortable fit across body shapes, including Indies; Quick-release buckles for fuss-free wear before walks
+- Care: Gentle hand wash in cool water with mild soap. Air dry in shade.
+- Measurements: Exact centimetre charts being confirmed before inventory launch.
+
+### Gadda Bed
+- URL: https://projectweb3002.github.io/snoot-clubproduct-gadda-bed.html
+- SKU: gadda-bed
+- Price: ₹2,199 (INR)
+- Category: Beds & Comfort (https://projectweb3002.github.io/snoot-club/shop-beds-comfort.html)
+- Suitable For: dog, cat
+- Options (Size): Cozy (Cats & Small Dogs), Classic (Medium Dogs), Sprawl (Large Dogs)
+- Summary: Inspired by the comfort of an Indian home gadda, this cushioned lounge bed gives dogs and cats a soft, grounded spot for post-zoomie naps. Styled in breezy mint and cream tones that blend right into your living room.
+- Highlights: Soft, cozy cushion inspired by classic Indian home comfort; Plush bolstered rim for head-resting and curling up; Designed to look cheerful and tidy in Indian living rooms
+- Care: Spot clean regularly or gentle machine wash on cold cycle. Dry flat in shade.
+- Measurements: Exact centimetre charts being confirmed before inventory launch.
+
+### Katori Bowl Set
+- URL: https://projectweb3002.github.io/snoot-clubproduct-katori-bowl-set.html
+- SKU: katori-bowl-set
+- Price: ₹699 (INR)
+- Category: Feeding Time (https://projectweb3002.github.io/snoot-club/shop-feeding-time.html)
+- Suitable For: dog, cat
+- Options (Colour Pair): Boop Pink + Biscuit, Mint + Biscuit
+- Summary: Mealtime deserves a little colour too. Our Katori Bowl Set brings a playful pastel pair in Boop Pink and Biscuit Yellow together on a neat mint mat, keeping feeding corners tidy and cheerful for both dogs and cats.
+- Highlights: Two-bowl set for food and water in signature Snoot Club shades; Wide, pet-friendly rounded shape inspired by everyday katoris; Easy to wipe clean after wet or dry meals
+- Care: Wash daily with warm water and mild pet-safe dish soap.
+- Measurements: Not listed yet.
+
+### Monsoon Towel
+- URL: https://projectweb3002.github.io/snoot-clubproduct-monsoon-towel.html
+- SKU: monsoon-towel
+- Price: ₹799 (INR)
+- Category: Grooming & Hygiene (https://projectweb3002.github.io/snoot-club/shop-grooming-hygiene.html)
+- Suitable For: dog, cat
+- Options (Colourway): Mint & Biscuit Stripes, Boop Pink & Cream
+- Summary: Rainy-day walks and bath time just got a whole lot easier. The Monsoon Towel wraps up wet fur fast, keeping sofas dry and pets snuggly in cheerful mint-and-biscuit stripes.
+- Highlights: Soft, absorbent weave built for Indian monsoons and bath days; Generous coverage for quick paw wipes or full-body wrap-ups; Includes a handy hanging loop to dry quickly between walks
+- Care: Machine wash cold with similar colours. Avoid fabric softeners to keep absorbency high.
+- Measurements: Not listed yet.
+
+### Festive Bandana
+- URL: https://projectweb3002.github.io/snoot-clubproduct-festive-bandana.html
+- SKU: festive-bandana
+- Price: ₹399 (INR)
+- Category: Birthday & Gifts (https://projectweb3002.github.io/snoot-club/shop-birthday-gifts.html)
+- Suitable For: dog, cat
+- Options (Size): S (Cats & Puppies), M (Medium Dogs), L (Large Dogs)
+- Summary: Dress up your favourite family member for Diwali, birthdays, Sunday brunches, or just because it is Tuesday. Lightweight cotton with cheerful Boop Pink and marigold Biscuit hues keeps pets comfy while stealing every family photo.
+- Highlights: Soft, breathable cotton that feels light on the neck; Festive Boop Pink & Biscuit print with cute tassel edge; Easy tie-on fit for dogs and cats alike
+- Care: Gentle cold hand wash separately. Warm iron on reverse if needed.
+- Measurements: Exact centimetre charts being confirmed before inventory launch.
+
+### Boop Plush Toy
+- URL: https://projectweb3002.github.io/snoot-clubproduct-boop-plush-toy.html
+- SKU: boop-plush-toy
+- Price: ₹199 (INR)
+- Category: Toys & Play (https://projectweb3002.github.io/snoot-club/shop-toys-play.html)
+- Suitable For: dog, cat
+- Options (Character): Pink Dumpling Squeaker, Mint Braid Rope, Biscuit Catnip Mouse
+- Summary: Big joy does not need a big price tag. Our Boop Plush Toy is an accessible everyday treat designed to spark instant playtime — whether it is a gentle toss across the hall or a cozy cuddle buddy.
+- Highlights: Accessible entry-level Snoot Club favourite starting at ₹199; Playful pastel textures chosen for dogs and cats; Great as a small gift or add-on to any birthday box
+- Care: Surface wipe or gentle hand wash. Always supervise playtime.
+- Measurements: Not listed yet.
+
+## Birthday & Gotcha Day Kit Builder
+- URL: https://projectweb3002.github.io/snoot-club/birthday.html
+- Party Items: Polka Boop Party Hat (₹199), Festive Birthday Bandana (₹399), Boop Plush Celebration Toy (₹199), Special Treat Katori Bowl (₹349)
+- Optional Decor: Pastel Balloon Pack (Pink, Mint & Biscuit) (₹149), Custom Name Party Banner & Paw Confetti (₹199), Snoot Squad Photo Prop Kit (₹249)
+- Includes: Snoot Club sticker with custom kits.
+
+## Monthly Club Box (Waitlist Only)
+- URL: https://projectweb3002.github.io/snoot-club/club-box.html
+- Status: Early-access waitlist only; not a purchasable offer yet. No card required and no recurring billing active.
+- Planned Contents: Playful toys, wearable accessories, seasonal Indian-weather goodies, and member stickers/milestone cards.
+
+## Categories
+- Toys & Play: https://projectweb3002.github.io/snoot-club/shop-toys-play.html
+- Beds & Comfort: https://projectweb3002.github.io/snoot-club/shop-beds-comfort.html
+- Walk & Travel: https://projectweb3002.github.io/snoot-club/shop-walk-travel.html
+- Feeding Time: https://projectweb3002.github.io/snoot-club/shop-feeding-time.html
+- Grooming & Hygiene: https://projectweb3002.github.io/snoot-club/shop-grooming-hygiene.html
+- Birthday & Gifts: https://projectweb3002.github.io/snoot-club/shop-birthday-gifts.html
+
+## Policies & Contact
+- Contact: https://projectweb3002.github.io/snoot-club/contact.html — Email: snootclubsupport@gmail.com, WhatsApp: +91 9876543210. Business address is not displayed.
+- Shipping Policy: https://projectweb3002.github.io/snoot-club/shipping-policy.html — Pan-India serviceable PIN codes; dispatch/transit SLAs pending confirmation.
+- Returns Policy: https://projectweb3002.github.io/snoot-club/returns-policy.html — Exchanges/returns on unused items in original packaging; hygiene exclusions apply to used bowls, towels, or chewed toys; return window pending confirmation.
+- Privacy Policy: https://projectweb3002.github.io/snoot-club/privacy-policy.html — LocalStorage used for cart/wishlist; DPDP Act legal review required before launch.
+- Terms & Conditions: https://projectweb3002.github.io/snoot-club/terms.html
+- FAQs: https://projectweb3002.github.io/snoot-club/faq.html

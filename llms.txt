@@ -1,0 +1,36 @@
+# Snoot Club
+
+> For the whole family, tails included. Snoot Club is an Indian pet lifestyle brand offering everyday essentials, custom birthday & gotcha day kits, and an upcoming monthly Club Box for dogs, cats, and Indian Indie pets. Prices are in INR starting at ₹199.
+
+## Key Pages
+- [Home](https://projectweb3002.github.io/snoot-club/): Brand overview, categories, and bestsellers.
+- [Shop All](https://projectweb3002.github.io/snoot-club/shop.html): Complete catalogue of 6 core pet essentials.
+- [Dogs & Indies](https://projectweb3002.github.io/snoot-club/dogs.html): Dog essentials including Indie-friendly walk gear.
+- [Cats](https://projectweb3002.github.io/snoot-club/cats.html): Cat toys, Cozy gadda beds, katori bowls, and bandanas.
+- [Birthday & Gotcha Day Builder](https://projectweb3002.github.io/snoot-club/birthday.html): Interactive custom party box builder.
+- [Monthly Club Box](https://projectweb3002.github.io/snoot-club/club-box.html): Early-access waitlist for monthly themed boxes.
+- [Pet Parenting Guides](https://projectweb3002.github.io/snoot-club/guides.html): 5 practical guides for Indian pet parents.
+- [About Snoot Club](https://projectweb3002.github.io/snoot-club/about.html): Brand story and mission.
+
+## Products (INR)
+- [Mesh Harness — ₹1,299](https://projectweb3002.github.io/snoot-club/product-mesh-harness.html): Airy, everyday walk harness designed for warm Indian mornings and playful pullers.
+- [Gadda Bed — ₹2,199](https://projectweb3002.github.io/snoot-club/product-gadda-bed.html): Our cozy nod to the classic Indian cotton gadda — plush, breathable, and nap-approved.
+- [Katori Bowl Set — ₹699](https://projectweb3002.github.io/snoot-club/product-katori-bowl-set.html): Two cheerful matte bowls inspired by Indian katoris — one for food, one for fresh water.
+- [Monsoon Towel — ₹799](https://projectweb3002.github.io/snoot-club/product-monsoon-towel.html): Plush, quick-dry striped towel made for muddy monsoon paws and post-bath zoomies.
+- [Festive Bandana — ₹399](https://projectweb3002.github.io/snoot-club/product-festive-bandana.html): Cheerful cotton bandana with playful tassel trim for festivals, birthdays, and gotcha days.
+- [Boop Plush Toy — ₹199](https://projectweb3002.github.io/snoot-club/product-boop-plush-toy.html): Our cheerful ₹199 entry-level playtime pick for instant tail wags and kitty pounces.
+
+## Guides
+- [How to Choose a Dog Harness for an Indian Indie Dog](https://projectweb3002.github.io/snoot-club/guide-dog-harness-indian-indie-dog.html): Indian Indie dogs often have deep chests and lean waists, so a good everyday harness needs adjustable straps, breathable padding for warm weather, and quick-release buckles that make getting out the door calm and fuss-free.
+- [How to Pick a Dog Bed for an Indian Home](https://projectweb3002.github.io/snoot-club/guide-dog-bed-indian-home.html): In Indian homes with marble or tiled floors and warm summers, a great dog bed balances breathable comfort, supportive head-resting bolsters, easy cold-water washing, and a footprint that fits naturally into your living room.
+- [How to Dry and Care for Your Dog in the Monsoon](https://projectweb3002.github.io/snoot-club/guide-dry-care-dog-monsoon-india.html): A calm monsoon routine starts right at the doorway: rinse off street mud, pat paws and belly dry thoroughly with an absorbent towel, hang wet gear to air out in humid weather, and watch closely for any skin or ear irritation.
+- [How to Plan a Dog or Cat Birthday (Gotcha Day) Party](https://projectweb3002.github.io/snoot-club/guide-dog-cat-birthday-gotcha-day-party.html): The happiest dog or cat birthday or gotcha day party keeps things calm, short, and centred on what your pet genuinely enjoys — a lightweight festive bandana, a special meal in a cheerful bowl, a quick family photo, and a new toy to unwrap.
+- [Gift Ideas for New Pet Parents in India](https://projectweb3002.github.io/snoot-club/guide-gift-ideas-new-pet-parents-india.html): The best gifts for new dog or cat parents in India are practical, size-friendly everyday essentials — such as a ₹199 plush toy, a ₹399 festive cotton bandana, a ₹699 two-bowl katori set, a ₹799 monsoon towel, or a custom gotcha day kit.
+
+## Policies & Support
+- [Contact Us](https://projectweb3002.github.io/snoot-club/contact.html)
+- [FAQs](https://projectweb3002.github.io/snoot-club/faq.html)
+- [Shipping Policy](https://projectweb3002.github.io/snoot-club/shipping-policy.html)
+- [Return & Refund Policy](https://projectweb3002.github.io/snoot-club/returns-policy.html)
+- [Privacy Policy](https://projectweb3002.github.io/snoot-club/privacy-policy.html)
+- [Terms & Conditions](https://projectweb3002.github.io/snoot-club/terms.html)

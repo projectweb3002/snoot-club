@@ -1,0 +1,60 @@
+# Snoot Club robots.txt — Search & AI Answer Engine Crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+# Optional: Uncomment to allow or disallow Common Crawl
+# User-agent: CCBot
+# Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart/
+Disallow: /api/
+
+Sitemap: https://projectweb3002.github.io/snoot-club/sitemap.xml

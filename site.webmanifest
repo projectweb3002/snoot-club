@@ -1,0 +1,22 @@
+{
+  "name": "Snoot Club",
+  "short_name": "Snoot Club",
+  "description": "For the whole family, tails included. Playful Indian pet lifestyle essentials, birthday kits, and monthly happy boxes.",
+  "lang": "en-IN",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFF7EC",
+  "theme_color": "#FFF7EC",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
