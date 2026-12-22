@@ -178,3 +178,11 @@ Do **not** activate recurring billing until you connect a real subscription back
 - [ ] Connect Razorpay live keys + backend signature verification on `checkout.html`.
 - [ ] Connect Formspree / Brevo / backend endpoints for Newsletter and Club Box Waitlist.
 - [ ] Add Google Analytics 4 (GA4) and Meta Pixel tags if running performance campaigns.
+
+---
+
+## Private Admin Studio
+
+A private website management dashboard is included at `/admin/`. It uses passwordless email sign-in (Supabase) and a Cloudflare Worker API that allowlists one admin email before it can read or commit approved repository files to GitHub. The dashboard includes a starter SEO audit and source editor. It is intentionally not active until credentials and the Worker are configured.
+
+**Setup guide:** See [`ADMIN-SETUP.md`](ADMIN-SETUP.md) and [`worker/README.md`](worker/README.md). Never place a GitHub token or other server secret in `admin/admin.js`.

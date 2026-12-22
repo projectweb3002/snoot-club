@@ -665,48 +665,56 @@ Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 # Optional: Uncomment to allow or disallow Common Crawl
 # User-agent: CCBot
@@ -717,6 +725,7 @@ Allow: /
 Disallow: /checkout.html
 Disallow: /cart/
 Disallow: /api/
+Disallow: /admin/
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `;
