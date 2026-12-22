@@ -1,0 +1,9 @@
+name = "snoot-club-admin-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+GITHUB_OWNER = "projectweb3002"
+GITHUB_REPO = "snoot-club"
+GITHUB_BRANCH = "main"
+ALLOWED_ORIGIN = "https://projectweb3002.github.io"

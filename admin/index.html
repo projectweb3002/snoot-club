@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive"><meta name="googlebot" content="noindex,nofollow">
+  <title>Snoot Club · Admin Studio</title>
+  <link rel="icon" href="../assets/icons/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main id="loginView" class="login-wrap">
+    <section class="login-card"><img src="../assets/logo-wordmark.svg" alt="Snoot Club" class="logo">
+      <span class="eyebrow">PRIVATE WORKSPACE</span><h1>Welcome back.</h1><p>Sign in to manage your Snoot Club website.</p>
+      <form id="loginForm"><label for="email">Admin email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="primary" type="submit">Send secure login link <span>→</span></button></form>
+      <p id="loginMessage" class="message" aria-live="polite">Only the authorised admin email can access this workspace.</p>
+    </section>
+    <div class="login-foot">SNOOT CLUB ADMIN · PRIVATE ACCESS</div>
+  </main>
+  <div id="appView" class="app hidden">
+    <aside class="sidebar"><div class="brand"><img src="../assets/logo-wordmark.svg" alt="Snoot Club"><span>ADMIN STUDIO</span></div>
+      <div class="nav-label">WORKSPACE</div><nav id="nav">
+        <button class="nav-item active" data-panel="overview"><i>▦</i> Overview</button>
+        <button class="nav-item" data-panel="pages"><i>▤</i> Pages & SEO</button>
+        <button class="nav-item" data-panel="audit"><i>⌕</i> SEO Audit</button>
+        <button class="nav-item" data-panel="editor"><i>✎</i> Source Editor</button>
+        <button class="nav-item" data-panel="technical"><i>⌘</i> Technical SEO</button>
+      </nav>
+      <div class="side-bottom"><a href="../" target="_blank" rel="noopener">↗ View live website</a><button id="logoutBtn" class="logout">⇥ Sign out</button></div>
+    </aside>
+    <main class="main"><header class="topbar"><div><span class="eyebrow">SNOOT CLUB / CONTROL CENTRE</span><h2 id="panelTitle">Overview</h2></div><div class="top-actions"><span class="status-dot">Connected session</span><button id="refreshBtn" class="icon-btn" title="Refresh">↻</button><span id="adminEmail" class="user-pill">Admin</span></div></header>
+      <div id="notice" class="notice hidden" role="status"></div>
+      <section id="overviewPanel" class="panel"><div class="welcome"><div><span class="eyebrow">YOUR STORE, AT A GLANCE</span><h1>Good work starts<br>with a <em>healthy website.</em></h1><p>Review your pages, resolve SEO issues and publish updates from one place.</p></div><div class="welcome-mark">🐾</div></div>
+        <div class="stats"><article class="stat"><span>Website pages</span><strong id="pageCount">—</strong><small>HTML files in repository</small></article><article class="stat"><span>SEO issues found</span><strong id="issueCount">—</strong><small>From the latest local scan</small></article><article class="stat"><span>Source files</span><strong id="sourceCount">—</strong><small>Editable project files</small></article><article class="stat"><span>Last scan</span><strong id="scanTime">Not run</strong><small>Run an audit for current results</small></article></div>
+        <div class="section-head"><div><span class="eyebrow">QUICK ACCESS</span><h3>What would you like to improve?</h3></div></div><div class="quick-grid"><button data-go="audit"><b>⌕</b><strong>Run SEO audit</strong><span>Find missing metadata and technical issues.</span></button><button data-go="pages"><b>▤</b><strong>Manage page SEO</strong><span>Review page titles, descriptions and headings.</span></button><button data-go="editor"><b>✎</b><strong>Edit website source</strong><span>Update content, templates and configuration.</span></button></div>
+      </section>
+      <section id="pagesPanel" class="panel hidden"><div class="panel-intro"><div><span class="eyebrow">CONTENT & SEARCH VISIBILITY</span><h3>Pages & SEO</h3><p>Choose a generated page to inspect its current search metadata. Edit source files to make durable changes.</p></div><button class="primary small" data-go="audit">Run audit</button></div><div class="toolbar"><input id="pageSearch" placeholder="Search pages…"><select id="pageFilter"><option value="all">All pages</option><option value="issues">Pages with issues</option></select></div><div id="pageList" class="table-wrap"></div></section>
+      <section id="auditPanel" class="panel hidden"><div class="panel-intro"><div><span class="eyebrow">CRAWL & ON-PAGE REVIEW</span><h3>SEO audit</h3><p>Checks the repository's rendered HTML for common on-page and technical signals. It is a diagnostic, not a Google ranking guarantee.</p></div><button id="runAudit" class="primary small">Run full audit ↗</button></div><div id="auditSummary" class="audit-summary"><div class="empty">Run an audit to inspect your website.</div></div><div id="auditResults"></div></section>
+      <section id="editorPanel" class="panel hidden"><div class="panel-intro"><div><span class="eyebrow">DIRECT REPOSITORY EDITING</span><h3>Source editor</h3><p>Edit source files and commit changes to GitHub. Generated HTML is rebuilt from templates when the deployment workflow runs.</p></div></div><div class="editor-layout"><div class="file-pane"><input id="fileSearch" placeholder="Find a file…"><div id="fileList" class="file-list"><div class="empty">Loading repository files…</div></div></div><div class="code-pane"><div class="editor-toolbar"><strong id="selectedFile">Select a source file</strong><span id="dirtyState">No file selected</span></div><textarea id="codeEditor" spellcheck="false" disabled placeholder="Choose a file from the left to edit its contents."></textarea><div class="editor-actions"><span>Changes are committed to the configured Git branch.</span><button id="saveFile" class="primary small" disabled>Save & commit</button></div></div></div></section>
+      <section id="technicalPanel" class="panel hidden"><div class="panel-intro"><div><span class="eyebrow">CRAWLABILITY & INDEXING</span><h3>Technical SEO</h3><p>Inspect important technical files and review deployment requirements.</p></div></div><div class="tech-grid"><article><b>robots.txt</b><p>Controls crawler access. Review rules before changing them.</p><button data-open-file="robots.txt">Open in editor →</button></article><article><b>sitemap.xml</b><p>Lists canonical URLs for search engines. Your build script regenerates it.</p><button data-open-file="sitemap.xml">Open in editor →</button></article><article><b>build.mjs</b><p>Generates HTML pages, metadata, schema, sitemap and robots directives.</p><button data-open-file="build.mjs">Open in editor →</button></article><article><b>templates/helpers.mjs</b><p>Shared canonical URL and SEO helper configuration.</p><button data-open-file="templates/helpers.mjs">Open in editor →</button></article></div><div class="callout"><strong>Publishing workflow</strong><p>Changes are committed to GitHub. GitHub Actions then runs the existing Node build and deploys the generated website. Configure GitHub Pages to use GitHub Actions once during setup.</p></div></section>
+      <footer>Made for Snoot Club <span>·</span> Private Admin Studio <span>·</span> <a href="../" target="_blank" rel="noopener">Open storefront ↗</a></footer>
+    </main>
+  </div>
+  <script src="admin.js"></script>
+</body></html>
